@@ -279,7 +279,7 @@ Ideal for AI applications (chatbots, research assistants, content generation), S
 
 ---
 
-## **[cloro](https://cloro.dev)**
+## **[cloro](https://cloro.com)**
 
 The only API here that returns AI answer engines as structured data, alongside Google Search, Bing Search and Google News.
 
@@ -294,7 +294,7 @@ Pricing is credit-based and the credits are consumed per surface, which is more 
 
 Geo-targeting works at country and US state level on the AI surfaces, and at city level on Google via canonical location names or a pre-encoded UULE string. Async and webhook delivery are available for batch workloads, which matters here more than on a standard SERP API because AI answers stream and a sync call can take several seconds longer than a page fetch.
 
-The integration surface is deliberately small: one REST API, official Python and Node clients, and a hosted [MCP server](https://github.com/cloro-dev/mcp-server) whose source is public if you want to read what runs before pointing an agent at it. Documentation is at [cloro.dev/docs](https://cloro.dev/docs).
+The integration surface is deliberately small: one REST API, official Python and Node clients, and a hosted [MCP server](https://github.com/cloro-dev/mcp-server) whose source is public if you want to read what runs before pointing an agent at it. Documentation is at [cloro.com/docs](https://cloro.com/docs).
 
 cloro fits teams tracking brand visibility in AI answers, building GEO or AEO products, or feeding citation data into their own dashboards and warehouses. It is API-first with no bundled UI, so if what you need is a dashboard a marketing team logs into rather than a data layer you build on, one of the AI-visibility platforms will suit you better.
 
